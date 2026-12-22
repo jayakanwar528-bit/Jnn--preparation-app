@@ -40,7 +40,8 @@ display: block;
 #home {
 display: block;
 }
-.page:target ~ #home {
+#home:has(~ .page:target) {
+  
 display: none;
 }
 </style>
