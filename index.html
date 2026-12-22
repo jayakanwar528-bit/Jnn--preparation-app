@@ -1,80 +1,15 @@
-<!DOCTYPE html><html lang="en">
+<!DOCTYPE html>
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>JNN Preparation App</title>
 <style>
-body {
-font-family: Arial;
-margin: 0;
-background: #f0f4ff;
-text-align: center;
-}
-header {
-background: #253b80;
-color: white;
-padding: 25px;
-}
-.card {
-background: white;
-margin: 15px;
-padding: 20px;
-border-radius: 12px;
-}
-a {
-display: block;
-background: #253b80;
-color: white;
-padding: 14px;
-margin: 12px;
-border-radius: 8px;
-text-decoration: none;
-}
-.page {
-display: none;
-padding: 20px;
-}
-.page:target {
-display: block;
-}
-#home {
-display: block;
-}
-#home:has(~ .page:target) {
-  
-display: none;
-}
+body { font-family: Arial; background: #f0f4ff; text-align: center; margin: 0; }
+header { background: #243b80; color: white; padding: 20px; }
+button { display: block; width: 90%; margin: 12px auto; padding: 16px; background: #3156b8; color: white; border: none; border-radius: 10px; font-size: 17px; }
+.page { display: none; padding: 20px; }
+#home { display: block; }
 </style>
 </head>
-<body><header>
-<h1>JNN Preparation App</h1>
-<p>Your Success Starts Here!</p>
-</header><div id="home">
-<h2>Welcome Students!</h2>
-<a href="#study">📚 Study Material</a>
-<a href="#notes">📝 Notes</a>
-<a href="#practice">🎯 Practice Questions</a>
-<a href="#tests">🧠 Mock Tests</a>
-<a href="#progress">📊 Student Progress</a>
-</div><div id="study" class="page">
-<h2>Study Material</h2>
-<p>Welcome to Study Material</p>
-<a href="#">Home</a>
-</div><div id="notes" class="page">
-<h2>Notes</h2>
-<p>Your Study Notes</p>
-<a href="#">Home</a>
-</div><div id="practice" class="page">
-<h2>Practice Questions</h2>
-<p>Practice and Learn</p>
-<a href="#">Home</a>
-</div><div id="tests" class="page">
-<h2>Mock Tests</h2>
-<p>Test Your Knowledge</p>
-<a href="#">Home</a>
-</div><div id="progress" class="page">
-<h2>Student Progress</h2>
-<p>Track Your Progress</p>
-<a href="#">Home</a>
-</div></body>
-</html>
+<body>
